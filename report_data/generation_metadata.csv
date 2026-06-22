@@ -1,0 +1,6 @@
+key,value
+data_source,Tencent
+adjustment,unadjusted
+download_start_date,2023-01-01
+fixed_end_date,2026-06-19
+generation_mode,offline

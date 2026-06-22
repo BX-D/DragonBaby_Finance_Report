@@ -1,0 +1,12 @@
+metric,value
+sample_start,2024-05-27
+sample_end,2026-06-18
+close_observations,501.0
+scenario_count,500.0
+confidence_level,0.96
+tail_rank,20.0
+initial_total_wan,1205.0
+var_wan,28.653856540619472
+max_loss_wan,144.3860623491678
+min_loss_wan,-137.87041916895623
+mean_loss_wan,-0.9893858039353572

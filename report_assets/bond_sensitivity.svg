@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="626.267969pt" height="360.821562pt" viewBox="0 0 626.267969 360.821562" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-06-22T11:09:39.803042</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360.821562 
+L 626.267969 360.821562 
+L 626.267969 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 35.779688 324.510625 
+L 619.067969 324.510625 
+L 619.067969 22.966875 
+L 35.779688 22.966875 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 62.292791 324.510625 
+L 62.292791 22.966875 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m4681a52904" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m4681a52904" x="62.292791" y="324.510625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="62.292791" y="338.710625" transform="rotate(-0 62.292791 338.710625)">-0.6</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 150.669804 324.510625 
+L 150.669804 22.966875 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m4681a52904" x="150.669804" y="324.510625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="150.669804" y="338.710625" transform="rotate(-0 150.669804 338.710625)">-0.4</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 239.046816 324.510625 
+L 239.046816 22.966875 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m4681a52904" x="239.046816" y="324.510625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="239.046816" y="338.710625" transform="rotate(-0 239.046816 338.710625)">-0.2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 327.423828 324.510625 
+L 327.423828 22.966875 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m4681a52904" x="327.423828" y="324.510625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="327.423828" y="338.710625" transform="rotate(-0 327.423828 338.710625)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 415.80084 324.510625 
+L 415.80084 22.966875 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m4681a52904" x="415.80084" y="324.510625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="415.80084" y="338.710625" transform="rotate(-0 415.80084 338.710625)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 504.177853 324.510625 
+L 504.177853 22.966875 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m4681a52904" x="504.177853" y="324.510625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="504.177853" y="338.710625" transform="rotate(-0 504.177853 338.710625)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 592.554865 324.510625 
+L 592.554865 22.966875 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m4681a52904" x="592.554865" y="324.510625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="592.554865" y="338.710625" transform="rotate(-0 592.554865 338.710625)">0.6</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="327.423828" y="352.230937" transform="rotate(-0 327.423828 352.230937)">到期收益率变动（百分点）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15">
+      <path d="M 35.779688 314.832199 
+L 619.067969 314.832199 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <defs>
+       <path id="m3ac9e8fea2" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3ac9e8fea2" x="35.779688" y="314.832199" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.779688" y="318.432199" transform="rotate(-0 28.779688 318.432199)">-6</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17">
+      <path d="M 35.779688 273.005739 
+L 619.067969 273.005739 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m3ac9e8fea2" x="35.779688" y="273.005739" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.779688" y="276.605739" transform="rotate(-0 28.779688 276.605739)">-4</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <path d="M 35.779688 231.179279 
+L 619.067969 231.179279 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m3ac9e8fea2" x="35.779688" y="231.179279" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.779688" y="234.779279" transform="rotate(-0 28.779688 234.779279)">-2</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_21">
+      <path d="M 35.779688 189.352818 
+L 619.067969 189.352818 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m3ac9e8fea2" x="35.779688" y="189.352818" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.779688" y="192.952818" transform="rotate(-0 28.779688 192.952818)">0</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23">
+      <path d="M 35.779688 147.526358 
+L 619.067969 147.526358 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m3ac9e8fea2" x="35.779688" y="147.526358" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.779688" y="151.126358" transform="rotate(-0 28.779688 151.126358)">2</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_25">
+      <path d="M 35.779688 105.699898 
+L 619.067969 105.699898 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m3ac9e8fea2" x="35.779688" y="105.699898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.779688" y="109.299898" transform="rotate(-0 28.779688 109.299898)">4</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_27">
+      <path d="M 35.779688 63.873438 
+L 619.067969 63.873438 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m3ac9e8fea2" x="35.779688" y="63.873438" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.779688" y="67.473438" transform="rotate(-0 28.779688 67.473438)">6</text>
+     </g>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="15.5" y="173.73875" transform="rotate(-90 15.5 173.73875)">债券价格近似变动（%）</text>
+    </g>
+   </g>
+   <g id="line2d_29">
+    <path d="M 62.292791 67.901546 
+L 592.554865 310.804091 
+L 592.554865 310.804091 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #4c78a8; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 62.292791 61.655919 
+L 99.853021 80.505764 
+L 137.413252 99.104916 
+L 174.973482 117.453376 
+L 212.533712 135.551144 
+L 250.093942 153.398219 
+L 287.654173 170.994601 
+L 325.214403 188.340291 
+L 362.774633 205.435288 
+L 400.334863 222.279593 
+L 437.895094 238.873205 
+L 475.455324 255.216125 
+L 513.015554 271.308352 
+L 550.575784 287.149886 
+L 588.136014 302.740728 
+L 592.554865 304.558464 
+L 592.554865 304.558464 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #f58518; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 62.292791 49.164664 
+L 84.387044 62.2783 
+L 106.481297 75.131701 
+L 128.57555 87.724868 
+L 150.669804 100.0578 
+L 172.764057 112.130498 
+L 194.85831 123.942962 
+L 216.952563 135.495191 
+L 239.046816 146.787185 
+L 261.141069 157.818945 
+L 283.235322 168.590471 
+L 305.329575 179.101762 
+L 327.423828 189.352818 
+L 349.518081 199.343641 
+L 371.612334 209.074228 
+L 393.706587 218.544581 
+L 415.80084 227.7547 
+L 437.895094 236.704584 
+L 459.989347 245.394234 
+L 482.0836 253.823649 
+L 504.177853 261.99283 
+L 526.272106 269.901777 
+L 548.366359 277.550488 
+L 570.460612 284.938966 
+L 590.34544 291.366095 
+L 592.554865 292.067209 
+L 592.554865 292.067209 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #54a24b; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 62.292791 36.673409 
+L 79.968194 48.79512 
+L 97.643596 60.639248 
+L 115.318999 72.205793 
+L 132.994401 83.494754 
+L 150.669804 94.506131 
+L 168.345206 105.239926 
+L 186.020608 115.696136 
+L 203.696011 125.874764 
+L 221.371413 135.775808 
+L 239.046816 145.399268 
+L 256.722218 154.745145 
+L 274.397621 163.813438 
+L 292.073023 172.604149 
+L 309.748426 181.117275 
+L 327.423828 189.352818 
+L 345.099231 197.310778 
+L 362.774633 204.991155 
+L 378.24061 211.483779 
+L 393.706587 217.763878 
+L 409.172565 223.831452 
+L 424.638542 229.686502 
+L 440.104519 235.329027 
+L 455.570496 240.759027 
+L 471.036473 245.976502 
+L 486.50245 250.981453 
+L 501.968427 255.773878 
+L 517.434405 260.353779 
+L 532.900382 264.721155 
+L 548.366359 268.876006 
+L 563.832336 272.818332 
+L 579.298313 276.548134 
+L 592.554865 279.575954 
+L 592.554865 279.575954 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #b279a2; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 35.779688 189.352818 
+L 619.067969 189.352818 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #6b7280; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 327.423828 324.510625 
+L 327.423828 22.966875 
+" clip-path="url(#pc956fb78cf)" style="fill: none; stroke: #6b7280; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 35.779688 324.510625 
+L 35.779688 22.966875 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 619.067969 324.510625 
+L 619.067969 22.966875 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 35.779688 324.510625 
+L 619.067969 324.510625 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 35.779688 22.966875 
+L 619.067969 22.966875 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 12px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="327.423828" y="16.966875" transform="rotate(-0 327.423828 16.966875)">固定修正久期下，不同凸性倍数的价格敏感性</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_35">
+     <path d="M 453.317969 36.27625 
+L 463.317969 36.27625 
+L 473.317969 36.27625 
+" style="fill: none; stroke: #4c78a8; stroke-width: 2.2; stroke-linecap: square"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="481.317969" y="39.77625" transform="rotate(-0 481.317969 39.77625)">凸性 = 0</text>
+    </g>
+    <g id="line2d_36">
+     <path d="M 453.317969 50.47625 
+L 463.317969 50.47625 
+L 473.317969 50.47625 
+" style="fill: none; stroke: #f58518; stroke-width: 2.2; stroke-linecap: square"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="481.317969" y="53.97625" transform="rotate(-0 481.317969 53.97625)">凸性 = C</text>
+    </g>
+    <g id="line2d_37">
+     <path d="M 539.347656 36.27625 
+L 549.347656 36.27625 
+L 559.347656 36.27625 
+" style="fill: none; stroke: #54a24b; stroke-width: 2.2; stroke-linecap: square"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="567.347656" y="39.77625" transform="rotate(-0 567.347656 39.77625)">凸性 = 3C</text>
+    </g>
+    <g id="line2d_38">
+     <path d="M 539.347656 50.47625 
+L 549.347656 50.47625 
+L 559.347656 50.47625 
+" style="fill: none; stroke: #b279a2; stroke-width: 2.2; stroke-linecap: square"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 10px; font-family: 'Songti SC', 'STSong', 'PingFang SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="567.347656" y="53.97625" transform="rotate(-0 567.347656 53.97625)">凸性 = 5C</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc956fb78cf">
+   <rect x="35.779688" y="22.966875" width="583.288281" height="301.54375"/>
+  </clipPath>
+ </defs>
+</svg>

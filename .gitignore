@@ -1,0 +1,56 @@
+# Python virtual environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Python tooling and test caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local plotting and application caches
+.matplotlib-cache/
+.cache/
+
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+# Editor and OS metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local Codex/agent state
+.codex/
+.agents/
+
+# Temporary render and preview outputs
+report-page-*.png
+finance-report-*.png
+*.log
+
+# Microsoft Office temporary files
+~$*.docx
+~$*.xlsx
+
+# Course-provided reference materials: keep local unless redistribution is allowed
+/第一次实验(python).pdf
+/第二次实验(python).pdf
+/第三次实验 (python).pdf
+/金融风险管理作业汇总.docx
+
+# Keep the reproducible project artifacts in Git:
+# - 金融风险管理实验报告.typ / 金融风险管理实验报告.pdf
+# - scripts/, report_data/, report_assets/, requirements.txt

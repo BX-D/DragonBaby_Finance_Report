@@ -1,0 +1,10 @@
+metric,value
+face_value,1000.0000000000
+coupon_rate,0.0800000000
+maturity,30.0000000000
+yield_rate,0.1000000000
+price,811.4617106602
+weight_sum,1.0000000000
+macaulay_duration,10.6468807305
+modified_duration,9.6789824823
+convexity,165.9137762983
